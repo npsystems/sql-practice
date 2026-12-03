@@ -10,9 +10,13 @@
 
 A WHERE statement is applied to each row of data by checking specific column values to determine whether it should be included in the results or not.
 
+In PostgreSQL, ILIKE is a case-insensitive pattern-matching operator used to search for string values that match a specific criteria
+
 **Why is it useful?**
 
 WHERE statements help us filter out information we may or may not need in certain analysis studies.
+
+While the standard SQL LIKE operator is strictly case-sensitive (meaning 'Apple' will not match 'apple'), ILIKE completely ignores character casing, making it perfect for handling unpredictable user inputs like names, emails, or search-box queries
 
 ## 3. Syntax
 ```sql
@@ -23,6 +27,8 @@ WHERE condition
     AND/OR another_condition
     AND/OR …;
 ```
+--- PostGre Syntax
+WHERE column ILIKE 'pattern'   -- PostgreSQL: case-insensitive
 
 **Key components:**
 - `WHERE`: creates a filter within the query that only searches for rows where the condition is met
@@ -127,4 +133,5 @@ These queries practice retrieving and filtering data from the `Movies` table usi
 ## 6. References
 - Resource 1: https://sqlbolt.com/lesson/select_queries_with_constraints
 - Resource 2: https://sqlbolt.com/lesson/select_queries_with_constraints_pt_2
+- Resource 3: https://www.learnwithsql.com/courses/filtering-and-logic/in-between-like
  
