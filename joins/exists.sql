@@ -1,0 +1,10 @@
+
+SELECT first_name, last_name
+FROM customers
+WHERE EXISTS (
+  SELECT 1
+  FROM orders
+  WHERE orders.customer_id = customers.id
+)
+ORDER BY last_name
+
