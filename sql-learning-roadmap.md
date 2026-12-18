@@ -81,13 +81,10 @@
 
 ### Conditional logic and subqueries
 - [ ] `CASE WHEN ... THEN ... ELSE ... END`
-- [ ] Create categories from values using `CASE`
-- [ ] Basic scalar and multi-row subqueries
 - [ ] Use `IN`, `EXISTS`, and `NOT EXISTS` appropriately
 
 ### CTEs and set operations
 - [ ] Common Table Expressions (CTEs) using `WITH`
-- [ ] Use a CTE to break a long query into readable steps
 - [ ] `UNION` and `UNION ALL`
 - [ ] Recognize `INTERSECT` and `EXCEPT`
 
