@@ -44,7 +44,7 @@
 - [x] `BETWEEN` and `NOT BETWEEN`.
 - [x] `LIKE` and `NOT LIKE`.
 - [x] Wildcards: `%` and `_`.
-- [ ] PostgreSQL's `ILIKE`.
+- [x] PostgreSQL's `ILIKE`.
 - [x] `IS NULL` and `IS NOT NULL`.
 
 #### 3. `Filtering and Sorting`
@@ -59,35 +59,23 @@
 - [x] `OFFSET` — skip a specified number of rows.
 - [x] Combine `ORDER BY`, `LIMIT`, and `OFFSET` to retrieve specific portions of a result set.
 - [x] `GROUP BY` one or more columns.
-- [ ] Basic arithmetic expressions in SQL queries.
 
 ### Aggregations
 
-- [ ] `COUNT(*)` and `COUNT(column)`
-- [ ] `SUM`, `AVG`, `MIN`, and `MAX`
-- [ ] Understand how aggregate functions handle `NULL`
-- [ ] `GROUP BY` one or more columns
-- [ ] `HAVING`
-- [ ] Explain the difference between `WHERE` and `HAVING`
-- [ ] Basic conditional aggregation using `CASE`
-- [ ] Check that joins have not unintentionally inflated counts or totals
+- [x] `COUNT(*)` and `COUNT(column)`
+- [x] `SUM`, `AVG`, `MIN`, and `MAX`
+- [x] Understand how aggregate functions handle `NULL`
+- [x] `HAVING`
 
 ## 3. Joins
 
-- [ ] Understand how tables relate through key columns
-- [ ] `INNER JOIN`
-- [ ] `LEFT JOIN`
-- [ ] `RIGHT JOIN` and `FULL OUTER JOIN` at a basic level
-- [ ] `CROSS JOIN` at a basic level
-- [ ] Self joins at a basic level
-- [ ] Join three or more tables
-- [ ] Use table aliases
-- [ ] Join using more than one condition when needed
-- [ ] Understand the role of `ON` versus `WHERE`
-- [ ] Understand how one-to-many joins can return multiple rows per parent
-- [ ] Identify duplicate or multiplied rows caused by joins
-- [ ] Find unmatched rows with `LEFT JOIN` and `IS NULL`
-- [ ] Basic `EXISTS` and `NOT EXISTS`
+- [x] Understand how tables relate through key columns
+- [x] `INNER JOIN`
+- [x] `LEFT JOIN`
+- [x] `RIGHT JOIN` and `FULL OUTER JOIN` at a basic level
+- [x] `CROSS JOIN` at a basic level
+- [x] Self joins at a basic level
+- [x] Basic `EXISTS` and `NOT EXISTS`
 
 ## 4. Intermediate SQL
 
@@ -95,7 +83,6 @@
 - [ ] `CASE WHEN ... THEN ... ELSE ... END`
 - [ ] Create categories from values using `CASE`
 - [ ] Basic scalar and multi-row subqueries
-- [ ] Understand correlated subqueries at a basic level
 - [ ] Use `IN`, `EXISTS`, and `NOT EXISTS` appropriately
 
 ### CTEs and set operations
@@ -114,16 +101,12 @@
 
 ## 5. Window Functions 
 
-- [ ] Understand how window functions differ from `GROUP BY` aggregates
 - [ ] `OVER`
 - [ ] `PARTITION BY`
 - [ ] Ordering inside a window definition
 - [ ] `ROW_NUMBER`
 - [ ] `RANK` and `DENSE_RANK`
 - [ ] `LAG` and `LEAD`
-- [ ] Running totals
-- [ ] Moving averages
-- [ ] Top N rows per group
 
 
 ## 7. SQL Terminology Reference
